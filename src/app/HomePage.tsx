@@ -115,6 +115,7 @@ function Navbar() {
 
         <nav className="hidden md:flex items-center gap-5 text-[#5b5b5b] font-medium text-[18px]">
           <a href="#what-i-do" className="hover:text-[#1e1e1e] transition-colors">What I Do</a>
+          <a href="/website-audit" className="hover:text-[#1e1e1e] transition-colors">Website Audits</a>
           <a href="#about" className="hover:text-[#1e1e1e] transition-colors">About Me</a>
           <a href="#testimonials" className="hover:text-[#1e1e1e] transition-colors">Testimonials</a>
         </nav>
@@ -135,6 +136,7 @@ function Navbar() {
       {open && (
         <div className="md:hidden bg-white border-t border-[#f2f2f2] px-6 py-6 flex flex-col gap-5">
           <a href="#what-i-do" className="text-[#5b5b5b] font-medium text-[18px]" onClick={() => setOpen(false)}>What I Do</a>
+          <a href="/website-audit" className="text-[#5b5b5b] font-medium text-[18px]" onClick={() => setOpen(false)}>Website Audits</a>
           <a href="#about" className="text-[#5b5b5b] font-medium text-[18px]" onClick={() => setOpen(false)}>About Me</a>
           <a href="#testimonials" className="text-[#5b5b5b] font-medium text-[18px]" onClick={() => setOpen(false)}>Testimonials</a>
           <a href="mailto:hello@maheux.me" className="flex items-center gap-2 bg-[#1e1e1e] text-[#f5f5f5] rounded-full px-8 py-3 font-medium self-start hover:bg-[#303030] transition-colors">
