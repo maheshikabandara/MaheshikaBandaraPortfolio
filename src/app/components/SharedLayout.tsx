@@ -25,11 +25,12 @@ export function Navbar() {
 
         <nav className="hidden md:flex items-center gap-5 text-[#5b5b5b] font-medium text-[18px]">
           <a href="/#what-i-do" className="hover:text-[#1e1e1e] transition-colors">What I Do</a>
+          <a href="/website-audit" className="hover:text-[#1e1e1e] transition-colors">Website Audits</a>
           <a href="/#about" className="hover:text-[#1e1e1e] transition-colors">About Me</a>
           <a href="/#testimonials" className="hover:text-[#1e1e1e] transition-colors">Testimonials</a>
         </nav>
 
-        <a href="mailto:hello@maheux.me" className="hidden md:flex items-center gap-2 bg-[#1e1e1e] text-[#f5f5f5] rounded-full px-8 py-3 font-medium text-[16px] hover:bg-[#303030] transition-colors">
+        <a href="mailto:hello@maheux.me" className="hidden md:flex items-center gap-2 bg-[#1e1e1e] text-white rounded-full px-8 py-3 font-medium text-[16px] hover:bg-[#303030] transition-colors">
           Contact Me <ArrowUpRight size={18} />
         </a>
 
@@ -45,6 +46,7 @@ export function Navbar() {
       {open && (
         <div className="md:hidden bg-white border-t border-[#f2f2f2] px-6 py-6 flex flex-col gap-5">
           <a href="/#what-i-do" onClick={() => setOpen(false)} className="text-[#5b5b5b] font-medium text-[18px]">What I Do</a>
+          <a href="/website-audit" onClick={() => setOpen(false)} className="text-[#5b5b5b] font-medium text-[18px]">Website Audits</a>
           <a href="/#about" onClick={() => setOpen(false)} className="text-[#5b5b5b] font-medium text-[18px]">About Me</a>
           <a href="/#testimonials" onClick={() => setOpen(false)} className="text-[#5b5b5b] font-medium text-[18px]">Testimonials</a>
           <a href="mailto:hello@maheux.me" className="flex items-center gap-2 bg-[#1e1e1e] text-white rounded-full px-8 py-3 font-medium self-start">
