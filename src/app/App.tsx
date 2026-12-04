@@ -390,12 +390,6 @@ function WhatIDo() {
               Responsive websites designed around clear content, strong visual hierarchy, and meaningful user journeys.
             </p>
           </div>
-           <div className="bg-white border border-[#ddd] rounded-[12px] px-6 py-8 flex flex-col gap-16 min-h-[200px] justify-between">
-            <p className="font-semibold text-[24px] text-[#1e1e1e] tracking-[-0.36px] leading-[1.3]">Website Audits</p>
-            <p className="text-[#5b5b5b] text-[18px] font-medium leading-[1.5] tracking-[0.09px]">
-              Find what's holding your website back with practical UX, design, and usability recommendations.
-            </p>
-          </div>
         </div>
       </div>
     </section>
