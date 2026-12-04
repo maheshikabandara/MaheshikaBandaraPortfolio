@@ -17,18 +17,23 @@ import {
 
 const ACCENT = "#FFA500";
 
+function GridBg() {
+  return (
+    <div
+      className="absolute inset-0 pointer-events-none"
+      style={{
+        backgroundImage:
+          "linear-gradient(to right,#f2f2f2 1px,transparent 1px),linear-gradient(to bottom,#f2f2f2 1px,transparent 1px)",
+        backgroundSize: "80px 80px",
+      }}
+    />
+  );
+}
+
 function Hero() {
   return (
-    <section className="relative bg-white overflow-hidden px-6 md:px-20 py-[120px] text-center">
-      {/* Homepage-style grid background */}
-      <div
-        className="absolute inset-0 pointer-events-none"
-        style={{
-          backgroundImage:
-            "linear-gradient(to right,#f2f2f2 1px,transparent 1px),linear-gradient(to bottom,#f2f2f2 1px,transparent 1px)",
-          backgroundSize: "80px 80px",
-        }}
-      />
+    <section className="relative bg-white overflow-hidden min-h-[75vh] flex items-center justify-center px-6 md:px-20 py-[120px] text-center">
+      <GridBg />
 
       <div className="relative z-10 max-w-4xl mx-auto flex flex-col items-center gap-7">
         <p style={{ color: ACCENT }} className="font-semibold text-[18px]">
@@ -47,7 +52,7 @@ function Hero() {
 
         <div className="flex flex-col sm:flex-row gap-4">
           <a
-            href="#free-review"
+            href="#packages"
             className="flex items-center justify-center gap-2 bg-[#1e1e1e] text-white rounded-full px-8 py-4 font-medium text-[18px] hover:bg-[#303030] transition-colors"
           >
             Get a Free Website Audit <ArrowUpRight size={20} />
@@ -101,10 +106,7 @@ function HowItHelps() {
       <div className="max-w-[1280px] mx-auto">
         <div className="flex flex-col lg:flex-row gap-12 items-end mb-16">
           <div className="lg:w-[560px] shrink-0">
-            <p
-              style={{ color: ACCENT }}
-              className="font-semibold text-[18px] mb-3"
-            >
+            <p style={{ color: ACCENT }} className="font-semibold text-[18px] mb-3">
               How the Audit Helps
             </p>
 
@@ -146,7 +148,7 @@ function HowItHelps() {
 
 function AuditPackages() {
   const freeFeatures = [
-    "First impression of your website",
+    "First impression of your homepage",
     "How clearly you explain your business",
     "Your main button and next steps",
     "Basic mobile review",
@@ -168,10 +170,7 @@ function AuditPackages() {
     >
       <div className="max-w-[1280px] mx-auto">
         <div className="text-center max-w-2xl mx-auto mb-16">
-          <p
-            style={{ color: ACCENT }}
-            className="font-semibold text-[18px] mb-3"
-          >
+          <p style={{ color: ACCENT }} className="font-semibold text-[18px] mb-3">
             Audit Packages
           </p>
 
@@ -181,17 +180,14 @@ function AuditPackages() {
 
           <p className="text-[#5b5b5b] text-[18px] leading-[1.5] mt-5">
             Start with a free homepage review or get a more detailed
-            look at your entire website.
+            look at your website.
           </p>
         </div>
 
         <div className="grid grid-cols-1 md:grid-cols-2 gap-6 items-stretch">
 
           {/* Free Package */}
-          <div
-            id="free-review"
-            className="bg-white border border-[#ddd] rounded-[16px] p-8 md:p-10 flex flex-col"
-          >
+          <div className="bg-white border border-[#ddd] rounded-[16px] p-8 md:p-10 flex flex-col">
             <p className="text-[#5b5b5b] font-semibold text-[16px]">
               Free
             </p>
@@ -214,10 +210,7 @@ function AuditPackages() {
             <div className="flex flex-col gap-5 mb-10">
               {freeFeatures.map((feature, index) => (
                 <div key={index} className="flex items-start gap-3">
-                  <Check
-                    size={20}
-                    className="text-[#5b5b5b] shrink-0 mt-1"
-                  />
+                  <Check size={20} className="text-[#5b5b5b] shrink-0 mt-1" />
                   <p className="text-[#5b5b5b] text-[16px] leading-[1.5]">
                     {feature}
                   </p>
@@ -225,13 +218,12 @@ function AuditPackages() {
               ))}
             </div>
 
-            {/* Free package delivery */}
             <div className="border-t border-[#e5e5e5] pt-5 mb-8">
               <p className="text-[#1e1e1e] font-semibold text-[16px]">
                 Your delivery includes:
               </p>
               <p className="text-[#5b5b5b] text-[16px] mt-3">
-                Loom video (5–8 min)
+                Personalized Loom video (5–8 min)
               </p>
             </div>
 
@@ -263,7 +255,7 @@ function AuditPackages() {
             <p className="font-bold text-[40px] text-white mt-4">
               $49
               <span className="text-[16px] font-medium text-[#d0d0d0]">
-                {" "}/ starting price
+                {" "} / starting price
               </span>
             </p>
 
@@ -277,26 +269,21 @@ function AuditPackages() {
             <div className="flex flex-col gap-5 mb-10">
               {paidFeatures.map((feature, index) => (
                 <div key={index} className="flex items-start gap-3">
-                  <Check
-                    size={20}
-                    style={{ color: ACCENT }}
-                    className="shrink-0 mt-1"
-                  />
+                  <Check size={20} style={{ color: ACCENT }} className="shrink-0 mt-1" />
                   <p className="text-[#e2e2e2] text-[16px] leading-[1.5]">
                     {feature}
                   </p>
                 </div>
               ))}
+            </div>
 
-              {/* Paid package delivery */}
-              <div className="border-t border-[#555] pt-5 mt-2">
-                <p className="text-white font-semibold text-[16px]">
-                  Your delivery includes:
-                </p>
-                <p className="text-[#e2e2e2] text-[16px] mt-3">
-                  Personalized Loom video + PDF report
-                </p>
-              </div>
+            <div className="border-t border-[#555] pt-5 mb-8">
+              <p className="text-white font-semibold text-[16px]">
+                Your delivery includes:
+              </p>
+              <p className="text-[#e2e2e2] text-[16px] mt-3">
+                Personalized Loom video + PDF report
+              </p>
             </div>
 
             <a
