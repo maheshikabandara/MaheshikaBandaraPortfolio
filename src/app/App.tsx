@@ -161,7 +161,9 @@ function Hero() {
           I Design Digital experiences that look good, work well, and grow brands.
         </h1>
 
-        <p className="text-[#5b5b5b] text-[18px] font-medium leading-[1.5] tracking-[0.09px] max-w-2xl">I'm Maheshika, a UI/UX and web designer creating thoughtful digital experiences that help businesses communicate clearly and connect with their customers.</p>
+        <p className="flex-1 text-[#5b5b5b] text-[18px] font-medium leading-[1.5] tracking-[0.09px]">
+  I help businesses create better digital experiences through intuitive UI/UX design, purposeful websites, and practical improvements that make their online presence work harder.
+</p>
 
         <div className="flex flex-col sm:flex-row gap-4 justify-center">
           <a href="https://cal.com/maheshikabandara/15min" target="_blank" rel="noopener noreferrer" className="flex items-center justify-center gap-2 bg-[#1e1e1e] text-[#f5f5f5] rounded-full px-8 py-4 font-medium text-[20px] hover:bg-[#303030] transition-colors">
@@ -367,29 +369,59 @@ function WhatIDo() {
       <div className="max-w-[1280px] mx-auto flex flex-col gap-16">
         <div className="flex flex-col lg:flex-row gap-12 items-end">
           <div className="lg:w-[471px] shrink-0 flex flex-col gap-3">
-            <p style={{ color: ACCENT }} className="font-semibold text-[18px] tracking-[0.09px]">What I Do</p>
+            <p
+              style={{ color: ACCENT }}
+              className="font-semibold text-[18px] tracking-[0.09px]"
+            >
+              What I Do
+            </p>
+
             <h2 className="font-bold text-[40px] md:text-[48px] leading-[1.1] tracking-[-0.96px] text-[#1e1e1e] capitalize">
               Thoughtful Design, Built Around Your Goals.
             </h2>
           </div>
+
           <p className="flex-1 text-[#5b5b5b] text-[18px] font-medium leading-[1.5] tracking-[0.09px]">
-            {"I help businesses create better digital experiences through intuitive UI/UX design, purposeful websites, and practical improvements that make their online presence work harder.}
+            I help businesses create better digital experiences through intuitive UI/UX design, purposeful websites, and practical improvements that make their online presence work harder.
           </p>
         </div>
 
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+        <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
+
+          {/* UI/UX Design */}
           <div className="bg-white border border-[#ddd] rounded-[12px] px-6 py-8 flex flex-col gap-16 min-h-[200px] justify-between">
-            <p className="font-semibold text-[24px] text-[#1e1e1e] tracking-[-0.36px] leading-[1.3]">UI/UX Design</p>
+            <p className="font-semibold text-[24px] text-[#1e1e1e] tracking-[-0.36px] leading-[1.3]">
+              UI/UX Design
+            </p>
+
             <p className="text-[#5b5b5b] text-[18px] font-medium leading-[1.5] tracking-[0.09px]">
               User flows, wireframes, prototypes, and intuitive digital experiences.
             </p>
           </div>
+
+          {/* Web Design */}
           <div className="bg-white border border-[#ddd] rounded-[12px] px-6 py-8 flex flex-col gap-16 min-h-[200px] justify-between">
-            <p className="font-semibold text-[24px] text-[#1e1e1e] tracking-[-0.36px] leading-[1.3]">Web Design</p>
+            <p className="font-semibold text-[24px] text-[#1e1e1e] tracking-[-0.36px] leading-[1.3]">
+              Web Design
+            </p>
+
             <p className="text-[#5b5b5b] text-[18px] font-medium leading-[1.5] tracking-[0.09px]">
               Responsive websites designed around clear content, strong visual hierarchy, and meaningful user journeys.
             </p>
           </div>
+
+          {/* Website Audits */}
+          <div className="bg-white border border-[#ddd] rounded-[12px] px-6 py-8 flex flex-col gap-16 min-h-[200px] justify-between">
+            <p className="font-semibold text-[24px] text-[#1e1e1e] tracking-[-0.36px] leading-[1.3]">
+              Website Audits
+            </p>
+
+            <p className="text-[#5b5b5b] text-[18px] font-medium leading-[1.5] tracking-[0.09px]">
+              Identify usability issues, design inconsistencies, and opportunities to improve your website experience.
+            </p>
+          </div>
+
+        </div>
       </div>
     </section>
   );
