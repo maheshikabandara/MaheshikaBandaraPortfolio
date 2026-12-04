@@ -369,11 +369,11 @@ function WhatIDo() {
           <div className="lg:w-[471px] shrink-0 flex flex-col gap-3">
             <p style={{ color: ACCENT }} className="font-semibold text-[18px] tracking-[0.09px]">What I Do</p>
             <h2 className="font-bold text-[40px] md:text-[48px] leading-[1.1] tracking-[-0.96px] text-[#1e1e1e] capitalize">
-              Turning ideas into experiences.
+              Thoughtful Design, Built Around Your Goals.
             </h2>
           </div>
           <p className="flex-1 text-[#5b5b5b] text-[18px] font-medium leading-[1.5] tracking-[0.09px]">
-            {"A selection of websites and digital experiences where I've worked through problems, explored solutions, and shaped the final experience."}
+            {"I help businesses create better digital experiences through intuitive UI/UX design, purposeful websites, and practical improvements that make their online presence work harder.}
           </p>
         </div>
 
