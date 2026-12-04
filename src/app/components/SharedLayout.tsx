@@ -8,6 +8,7 @@ import {
   Menu,
   X,
 } from "lucide-react";
+import imgFrame231 from "@/imports/Home/5e7bee56cd8bef0071b553d9d4ee3873c9cf4f9c.png";
 
 const ACCENT = "#FFA500";
 
@@ -105,7 +106,7 @@ export function BehindTheScreens() {
           <div className="flex-1 w-full min-w-0">
             <div className="rounded-[20px] overflow-hidden w-full h-[300px] md:h-[487px]">
               <img
-                src="/path-to-your-image"
+                src={imgFrame231}
                 alt="Maheshika"
                 className="w-full h-full object-cover"
               />
