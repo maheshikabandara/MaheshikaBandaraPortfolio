@@ -168,13 +168,22 @@ function Hero() {
 </p>
 
         <div className="flex flex-col sm:flex-row gap-4 justify-center">
-          <a href="https://cal.com/maheshikabandara/15min" target="_blank" rel="noopener noreferrer" className="flex items-center justify-center gap-2 bg-[#1e1e1e] text-[#f5f5f5] rounded-full px-8 py-4 font-medium text-[20px] hover:bg-[#303030] transition-colors">
-            {"Let's Work Together"} <ArrowUpRight size={22} />
-          </a>
-          <a href="#work" className="flex items-center justify-center border border-[#1e1e1e] text-[#1e1e1e] rounded-full px-8 py-4 font-medium text-[20px] hover:bg-[#f2f2f2] transition-colors">
-            View My Work
-          </a>
-        </div>
+            <a
+              href="/website-audit"
+              className="flex items-center justify-center gap-2 bg-[#1e1e1e] text-[#f5f5f5] rounded-full px-8 py-4 font-medium text-[20px] hover:bg-[#303030] transition-colors"
+            >
+              Get a Free Website Audit <ArrowUpRight size={22} />
+            </a>
+          
+            <a
+              href="https://cal.com/maheshikabandara/15min"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="flex items-center justify-center border border-[#1e1e1e] text-[#1e1e1e] rounded-full px-8 py-4 font-medium text-[20px] hover:bg-[#f2f2f2] transition-colors"
+            >
+              Let's Talk
+            </a>
+          </div>
 
         <p className="text-[#9a9a9a] text-[16px] font-medium tracking-[0.08px]">
           Available for selected projects and opportunities
