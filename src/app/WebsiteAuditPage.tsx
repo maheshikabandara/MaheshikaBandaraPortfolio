@@ -52,11 +52,12 @@ function Hero() {
 
         <div className="flex flex-col sm:flex-row gap-4">
           <a
-            href="#packages"
-            className="flex items-center justify-center gap-2 bg-[#1e1e1e] text-white rounded-full px-8 py-4 font-medium text-[18px] hover:bg-[#303030] transition-colors"
-          >
-            Get a Free Website Audit <ArrowUpRight size={20} />
-          </a>
+              href="https://tally.so/r/Z96XOy"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Get a Free Website Audit
+            </a>
 
           <a
             href="#packages"
@@ -227,12 +228,14 @@ function AuditPackages() {
               </p>
             </div>
 
-            <a
-              href="mailto:hello@maheux.me?subject=Free%20Homepage%20Review"
-              className="mt-auto flex items-center justify-center gap-2 bg-[#1e1e1e] text-white rounded-full px-6 py-4 font-medium text-[17px] hover:bg-[#303030] transition-colors"
-            >
-              Request a Free Review <ArrowUpRight size={20} />
-            </a>
+              <a
+                  href="https://tally.so/r/Z96XOy"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="mt-auto flex items-center justify-center gap-2 bg-[#1e1e1e] text-white rounded-full px-6 py-4 font-medium text-[17px] hover:bg-[#303030] transition-colors"
+                >
+                  Request a Free Review <ArrowUpRight size={20} />
+                </a>
           </div>
 
           {/* Paid Package */}
@@ -287,7 +290,9 @@ function AuditPackages() {
             </div>
 
             <a
-              href="mailto:hello@maheux.me?subject=Complete%20Website%20Audit%20Enquiry"
+              href="https://tally.so/r/WJ5XzJ"
+              target="_blank"
+              rel="noopener noreferrer"
               className="mt-auto flex items-center justify-center gap-2 bg-white text-[#1e1e1e] rounded-full px-6 py-4 font-medium text-[17px] hover:bg-[#f2f2f2] transition-colors"
             >
               Get a Website Audit <ArrowUpRight size={20} />
