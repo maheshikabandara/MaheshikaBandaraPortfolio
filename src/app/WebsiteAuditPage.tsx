@@ -52,12 +52,13 @@ function Hero() {
 
         <div className="flex flex-col sm:flex-row gap-4">
           <a
-              href="https://tally.so/r/Z96XOy"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              Get a Free Website Audit
-            </a>
+            href="https://tally.so/r/Z96XOy"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="flex items-center justify-center gap-2 bg-[#1e1e1e] text-[#f5f5f5] rounded-full px-8 py-4 font-medium text-[20px] hover:bg-[#303030] transition-colors"
+          >
+            Get a Free Website Audit <ArrowUpRight size={22} />
+          </a>
 
           <a
             href="#packages"
