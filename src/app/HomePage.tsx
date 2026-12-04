@@ -157,7 +157,7 @@ function Hero() {
           Web Developer
         </p>
 
-        <h1 className="font-bold text-[48px] sm:text-[60px] md:text-[72px] leading-[1.1] tracking-[-1.44px] text-[#1e1e1e] capitalize max-w-4xl">
+        <h1 className="font-bold text-[48px] sm:text-[60px] md:text-[64px] leading-[1.1] tracking-[-1.44px] text-[#1e1e1e] capitalize max-w-4xl">
           I Design Digital experiences that look good, work well, and grow brands.
         </h1>
 
