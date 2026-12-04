@@ -390,7 +390,6 @@ function WhatIDo() {
               Responsive websites designed around clear content, strong visual hierarchy, and meaningful user journeys.
             </p>
           </div>
-        </div>
       </div>
     </section>
   );
