@@ -337,7 +337,6 @@ function TheSolution() {
 }
 
 
-
 function SelectedWork() {
   const projects = [
     {
@@ -354,7 +353,10 @@ function SelectedWork() {
         {/* Section heading */}
         <div className="flex flex-col lg:flex-row gap-12 items-end mb-12">
           <div className="lg:w-[471px] shrink-0 flex flex-col gap-3">
-            <p style={{ color: ACCENT }} className="font-semibold text-[18px]">
+            <p
+              style={{ color: ACCENT }}
+              className="font-semibold text-[18px]"
+            >
               Selected Work
             </p>
 
@@ -376,48 +378,28 @@ function SelectedWork() {
           {projects.map((project, index) => (
             <div key={index} className="group">
 
-              {/* Live website preview */}
+              {/* Live desktop website preview */}
               <div className="relative overflow-hidden rounded-[16px] border border-[#e5e5e5] bg-[#f5f5f5]">
 
-                <div className="relative w-full aspect-[16/10] overflow-hidden bg-white">
+                <div className="project-preview relative w-full aspect-[16/10] overflow-hidden bg-white">
 
-                  {/* Desktop preview */}
-                  <div className="hidden md:block absolute inset-0 overflow-hidden">
-                    <iframe
-                      src={project.url}
-                      title={`${project.title} desktop preview`}
-                      loading="lazy"
-                      className="absolute top-0 left-0 border-0 pointer-events-none"
-                      style={{
-                        width: "1440px",
-                        height: "900px",
-                        transform: "scale(0.444)",
-                        transformOrigin: "top left",
-                      }}
-                      sandbox="allow-scripts allow-same-origin allow-forms allow-popups"
-                    />
-                  </div>
-
-                  {/* Mobile preview */}
-                  <div className="md:hidden absolute inset-0 overflow-hidden flex justify-center">
-                    <iframe
-                      src={project.url}
-                      title={`${project.title} mobile preview`}
-                      loading="lazy"
-                      className="absolute top-0 border-0 pointer-events-none"
-                      style={{
-                        width: "390px",
-                        height: "844px",
-                        transform: "scale(0.46)",
-                        transformOrigin: "top center",
-                      }}
-                      sandbox="allow-scripts allow-same-origin allow-forms allow-popups"
-                    />
-                  </div>
+                  <iframe
+                    src={project.url}
+                    title={`${project.title} desktop preview`}
+                    loading="lazy"
+                    className="absolute top-0 left-0 border-0 pointer-events-none"
+                    style={{
+                      width: "1440px",
+                      height: "900px",
+                      transform: "scale(var(--preview-scale))",
+                      transformOrigin: "top left",
+                    }}
+                    sandbox="allow-scripts allow-same-origin allow-forms allow-popups"
+                  />
 
                 </div>
 
-                {/* Open website */}
+                {/* Open full website */}
                 <a
                   href={project.url}
                   target="_blank"
@@ -426,6 +408,7 @@ function SelectedWork() {
                   aria-label={`Visit ${project.title} website`}
                 />
 
+                {/* Hover effect */}
                 <div className="absolute inset-0 z-0 bg-black/0 group-hover:bg-black/5 transition-colors pointer-events-none" />
 
               </div>
@@ -459,9 +442,24 @@ function SelectedWork() {
 
         </div>
       </div>
+
+      {/* Responsive preview scaling */}
+      <style>{`
+        .project-preview {
+          --preview-scale: 0.444;
+        }
+
+        @media (max-width: 767px) {
+          .project-preview {
+            --preview-scale: 0.25;
+          }
+        }
+      `}</style>
+
     </section>
   );
 }
+
 
 
 function WhatIDo() {
