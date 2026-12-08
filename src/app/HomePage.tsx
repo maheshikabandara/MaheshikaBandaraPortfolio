@@ -384,15 +384,23 @@ function SelectedWork() {
               {/* Live website preview */}
               <div className="relative overflow-hidden rounded-[16px] border border-[#e5e5e5] bg-[#f5f5f5]">
 
-                <div className="aspect-[16/10] overflow-hidden">
+                                
+                <div className="aspect-[16/10] overflow-hidden relative bg-white">
                   <iframe
                     src={project.url}
                     title={`${project.title} live preview`}
                     loading="lazy"
-                    className="w-full h-full border-0"
+                    className="absolute top-0 left-0 border-0"
+                    style={{
+                      width: "1440px",
+                      height: "900px",
+                      transform: "scale(0.444)",
+                      transformOrigin: "top left",
+                    }}
                     sandbox="allow-scripts allow-same-origin allow-forms allow-popups"
                   />
                 </div>
+
 
                 {/* Click to open website */}
                 <a
