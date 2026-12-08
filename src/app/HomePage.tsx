@@ -336,43 +336,111 @@ function TheSolution() {
   );
 }
 
-function SelectedWork() {
-  return (
-    <section id="work" className="bg-white overflow-hidden py-[100px]">
-      <style>{MARQUEE_CSS}</style>
 
-      <div className="max-w-[1280px] mx-auto px-6 md:px-20 mb-12">
-        <div className="flex flex-col lg:flex-row gap-12 items-end">
+function SelectedWork() {
+  const projects = [
+    {
+      title: "Avenly",
+      category: "Real Estate Website • Framer",
+      url: "https://avenly.framer.website/",
+    },
+  ];
+
+  return (
+    <section
+      id="work"
+      className="bg-white py-[100px] px-6 md:px-20"
+    >
+      <div className="max-w-[1280px] mx-auto">
+
+        {/* Section heading */}
+        <div className="flex flex-col lg:flex-row gap-12 items-end mb-12">
           <div className="lg:w-[471px] shrink-0 flex flex-col gap-3">
-            <p style={{ color: ACCENT }} className="font-semibold text-[18px] tracking-[0.09px]">Selected Work</p>
-            <h2 className="font-bold text-[40px] md:text-[48px] leading-[1.1] tracking-[-0.96px] text-[#1e1e1e] capitalize">
+            <p
+              style={{ color: ACCENT }}
+              className="font-semibold text-[18px]"
+            >
+              Selected Work
+            </p>
+
+            <h2 className="font-bold text-[40px] md:text-[48px] leading-[1.1] tracking-[-0.96px] text-[#1e1e1e]">
               Turning ideas into experiences.
             </h2>
           </div>
-          <p className="flex-1 text-[#5b5b5b] text-[18px] font-medium leading-[1.5] tracking-[0.09px]">
-            {"A selection of websites and digital experiences where I've worked through problems, explored solutions, and shaped the final experience."}
+
+          <p className="flex-1 text-[#5b5b5b] text-[18px] font-medium leading-[1.5]">
+            A selection of websites and digital experiences
+            where I've worked through problems, explored
+            solutions, and shaped the final experience.
           </p>
         </div>
-      </div>
 
-      {/* Marquee — desktop: full height strip; mobile: scaled so ~1 card visible */}
-      <div className="marquee-mobile-wrapper">
-        <div className="marquee-track">
-          <div className="marquee-copy-wrapper">
-            <div className="marquee-copy">
-              <Frame220 />
+        {/* Project cards */}
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
+
+          {projects.map((project, index) => (
+            <div key={index} className="group">
+
+              {/* Live website preview */}
+              <div className="relative overflow-hidden rounded-[16px] border border-[#e5e5e5] bg-[#f5f5f5]">
+
+                <div className="aspect-[16/10] overflow-hidden">
+                  <iframe
+                    src={project.url}
+                    title={`${project.title} live preview`}
+                    loading="lazy"
+                    className="w-full h-full border-0"
+                    sandbox="allow-scripts allow-same-origin allow-forms allow-popups"
+                  />
+                </div>
+
+                {/* Click to open website */}
+                <a
+                  href={project.url}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="absolute inset-0 z-10"
+                  aria-label={`Visit ${project.title} website`}
+                />
+
+                {/* Hover overlay */}
+                <div className="absolute inset-0 z-0 bg-black/0 group-hover:bg-black/5 transition-colors pointer-events-none" />
+
+              </div>
+
+              {/* Project information */}
+              <div className="flex items-center justify-between mt-5">
+
+                <div className="flex flex-col gap-1">
+                  <h3 className="text-[#1e1e1e] font-semibold text-[24px]">
+                    {project.title}
+                  </h3>
+
+                  <p className="text-[#777777] text-[16px]">
+                    {project.category}
+                  </p>
+                </div>
+
+                <a
+                  href={project.url}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="w-12 h-12 rounded-full border border-[#ddd] flex items-center justify-center text-[#1e1e1e] hover:bg-[#1e1e1e] hover:text-white transition-colors"
+                  aria-label={`Open ${project.title}`}
+                >
+                  <ArrowUpRight size={22} />
+                </a>
+
+              </div>
             </div>
-          </div>
-          <div className="marquee-copy-wrapper">
-            <div className="marquee-copy">
-              <Frame220 />
-            </div>
-          </div>
+          ))}
+
         </div>
       </div>
     </section>
   );
 }
+
 
 function WhatIDo() {
   return (
