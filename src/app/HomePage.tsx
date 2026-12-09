@@ -339,12 +339,17 @@ function TheSolution() {
 
 function SelectedWork() {
   const projects = [
-    {
-      title: "Avenly",
-      category: "Real Estate Website • Framer",
-      url: "https://avenly.framer.website/",
-    },
-  ];
+  {
+    title: "Avenly",
+    category: "Real Estate Website • Framer",
+    url: "https://avenly.framer.website/",
+  },
+  {
+    title: "Vantiq",
+    category: "Business Strategy & Advisory • Website",
+    url: "https://vantiq-gamma.vercel.app/",
+  },
+];
 
   return (
     <section id="work" className="bg-white py-[100px] px-6 md:px-20">
